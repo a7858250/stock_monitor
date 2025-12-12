@@ -1,0 +1,31 @@
+# 股票监测与模拟交易系统依赖包
+# Python版本: 3.11
+
+# GUI框架
+PyQt6==6.5.0
+PyQt6-Qt6==6.5.0
+PyQt6-sip==13.5.1
+
+# 数据获取
+tushare==1.2.89
+akshare==1.10.78
+
+# 数据处理
+pandas==2.0.3
+numpy==1.24.3
+
+# 图表绘制
+mplfinance==0.12.9b7
+matplotlib==3.7.2
+
+# 数据库
+sqlalchemy==2.0.17
+
+# 邮件发送
+pywin32==305; sys_platform == 'win32'
+
+# 日期时间处理
+python-dateutil==2.8.2
+
+# 其他工具
+pyinstaller==5.13.0; sys_platform == 'win32'
